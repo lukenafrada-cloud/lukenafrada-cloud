@@ -11,4 +11,4 @@ Economist and data scientist in Orem, Utah. I use causal inference and machine l
 - NFL win probability, deployed as an API *(in progress)*
 - Does legal sports betting push households into financial distress? *(in progress)*
 
-🌐 Website: https://lukenafrada-cloud.github.io
+🌐 Website: https://lukenafrada-cloud.github.io · 💼 [LinkedIn](https://www.linkedin.com/in/lukenafrada/) · ✉️ lukenafrada@gmail.com
